@@ -1,22 +1,22 @@
 # MEASURED PROFILE
 
-*Generated 2026-11-26T09:22:47.313130Z for [@4444J99](https://github.com/4444J99). Counts come from the GitHub API; derived observations name their transformation. No percentile ranking is published because this repository does not carry a validated population distribution.*
+*Generated 2026-12-02T09:29:19.011310Z for [@4444J99](https://github.com/4444J99). Counts come from the GitHub API; derived observations name their transformation. No percentile ranking is published because this repository does not carry a validated population distribution.*
 
-*Source implementation: `4444J99/laurea` at `9edbf2d281f725e7f8c5ca13bbe0db5ba741e75e`.*
+*Source implementation: `4444J99/laurea` at `9ebb6286e17fb6e577ab29d3a3b2a1a414e9765c`.*
 
 ## Source coverage
 
 Collection: **complete**. Health: **unmeasured**.
 
-Observed repositories: 84; private repositories excluded: 0; failed sources: 0.
+Observed repositories: 85; private repositories excluded: 0; failed sources: 0.
 
 Token-visible membership scope is not an administered-estate census. Default SHA identifies a source generation; it does not prove executed verification, security coverage or PR readiness.
 
 ## CI health across the active corpus — **measured**
 
-**Observed:** 0.9 fraction
+**Observed:** 0.8 fraction
 
-35 of 41 active repositories have a green latest completed default-branch run; 2 have no CI at all.
+34 of 42 active repositories have a green latest completed default-branch run; 2 have no CI at all.
 
 **Definition:** REST check-runs and commit status on the default-branch head.
 
@@ -24,9 +24,9 @@ Token-visible membership scope is not an administered-estate census. Default SHA
 
 ## GitHub contribution activity (12 months) — **measured**
 
-**Observed:** 54,564 contribution events
+**Observed:** 56,105 contribution events
 
-GitHub reports 54,564 contribution-calendar events in the last 12 months. Associated API fields report 5,293 commits, 1,809 pull requests, 58 reviews, and 1,894 issues; these fields are not an additive breakdown.
+GitHub reports 56,105 contribution-calendar events in the last 12 months. Associated API fields report 5,752 commits, 2,234 pull requests, 58 reviews, and 2,166 issues; these fields are not an additive breakdown.
 
 **Definition:** GitHub GraphQL contributionsCollection and contributionCalendar.
 
@@ -34,9 +34,9 @@ GitHub reports 54,564 contribution-calendar events in the last 12 months. Associ
 
 ## Documentation density across the active corpus — **measured**
 
-**Observed:** 1 fraction
+**Observed:** 1.0 fraction
 
-41 of 41 active repositories have a README of at least 1024 bytes; 34 have a docs/ directory.
+41 of 42 active repositories have a README of at least 1024 bytes; 35 have a docs/ directory.
 
 **Definition:** REST git-trees probe of the default branch; substantive means at least 1024 bytes.
 
@@ -54,9 +54,9 @@ GitHub returned 10 organization memberships for this account.
 
 ## Pull requests opened (12 months) — **measured**
 
-**Observed:** 1,809 pull requests
+**Observed:** 2,234 pull requests
 
-GitHub reports 1,809 pull requests opened in the trailing 12-month collection.
+GitHub reports 2,234 pull requests opened in the trailing 12-month collection.
 
 **Definition:** GitHub GraphQL contributionsCollection.totalPullRequestContributions.
 
@@ -64,9 +64,9 @@ GitHub reports 1,809 pull requests opened in the trailing 12-month collection.
 
 ## Visible non-fork repository corpus — **measured**
 
-**Observed:** 60 repositories
+**Observed:** 61 repositories
 
-60 non-fork repositories were visible across the personal account and 10 organization memberships returned by the API.
+61 non-fork repositories were visible across the personal account and 10 organization memberships returned by the API.
 
 **Definition:** GitHub GraphQL repositories connections with isFork=false.
 
@@ -74,9 +74,9 @@ GitHub reports 1,809 pull requests opened in the trailing 12-month collection.
 
 ## Test-suite presence across the active corpus — **measured**
 
-**Observed:** 1.0 fraction
+**Observed:** 0.9 fraction
 
-39 of 41 active repositories show a test signal: a tests/ or test/ directory, a *_test.py or *.test.* file, pyproject [tool.pytest], or a CI test step.
+39 of 42 active repositories show a test signal: a tests/ or test/ directory, a *_test.py or *.test.* file, pyproject [tool.pytest], or a CI test step.
 
 **Definition:** REST git-trees probe of the default branch plus workflow-file read.
 
@@ -86,7 +86,7 @@ GitHub reports 1,809 pull requests opened in the trailing 12-month collection.
 
 **Observed:** 4 primary-language labels
 
-GitHub assigns 4 distinct primary-language labels across the visible non-fork corpus — led by Python (35), TypeScript (10), HTML (8), JavaScript (3).
+GitHub assigns 4 distinct primary-language labels across the visible non-fork corpus — led by Python (35), TypeScript (10), HTML (9), JavaScript (3).
 
 **Definition:** Distinct repository.primaryLanguage.name values in the visible corpus.
 
